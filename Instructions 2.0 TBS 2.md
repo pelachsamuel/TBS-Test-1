@@ -1,3 +1,5 @@
+Hello
+
 # TBS 2.0 Product Management Assistant Instructions
 
 ## Context
